@@ -1,0 +1,18 @@
+# News
+
+## February 4, 2022 Repository Restructuring
+We have just implemented a repository restructuring that compresses the [opae-libs](https://github.com/OPAE/opae-libs.git) repository into the opae-sdk repository, removing the treatment of the opae-libs repo as a subtree. The libraries previously found in opae-libs are now located within the opae-sdk/libraries folder, and submitting pull requests to the separate opae-libs repository is no longer required in order to modify the libraries! 
+
+Additionally, the test infrastructure previously located at [opae-test](https://github.com/OPAE/opae-test.git) is now contained in opae-sdk as well. With this change, pull requests to opae-test are no longer required.
+
+Please be aware of the following cmake changes related to this restructuring:
+| Old variable name | New variable name |
+|---|---|
+| OPAE_BUILD_EXTRA_TOOLS_USERCLK  | OPAE_BUILD_USERCLK |
+| OPAE_BUILD_EXTRA_TOOLS_FPGADIAG | OPAE_BUILD_FPGADIAG |
+| OPAE_BUILD_EXTRA_TOOLS_MMLINK   | OPAE_BUILD_MMLINK |
+| OPAE_BUILD_EXTRA_TOOLS_PAC_HSSI_CONFIG | OPAE_BUILD_PAC_HSSI_CONFIG |
+| OPAE_BUILD_EXTRA_TOOLS_FPGABIST | OPAE_BUILD_FPGABIST |
+| OPAE_BUILD_EXTRA_TOOLS_OPAEIO | OPAE_BUILD_OPAEIO |
+
+Finally, note that OPAE_BUILD_LEGACY=ON is no longer required in order to build the OPAE RPMs, as fpgad has been relocated into the opae-sdk repository.
