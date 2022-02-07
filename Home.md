@@ -15,4 +15,6 @@ Please be aware of the following cmake changes related to this restructuring:
 | OPAE_BUILD_EXTRA_TOOLS_FPGABIST | OPAE_BUILD_FPGABIST |
 | OPAE_BUILD_EXTRA_TOOLS_OPAEIO | OPAE_BUILD_OPAEIO |
 
-Finally, note that OPAE_BUILD_LEGACY=ON is no longer required in order to build the OPAE RPMs, as fpgad has been relocated into the opae-sdk repository.
+Note that OPAE_BUILD_LEGACY=ON is no longer required in order to build the OPAE RPMs, as fpgad has been relocated into the opae-sdk repository.
+
+The new structure affects master and any future release branches. Branch release/2.0.10 and prior still use the previous repo layout.
