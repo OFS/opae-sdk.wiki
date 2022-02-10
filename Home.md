@@ -18,3 +18,8 @@ Please be aware of the following cmake changes related to this restructuring:
 Note that OPAE_BUILD_LEGACY=ON is no longer required in order to build the OPAE RPMs, as fpgad has been relocated into the opae-sdk repository.
 
 The new structure affects master and any future release branches. Branch release/2.0.10 and prior still use the previous repo layout.
+
+When building from the release branches and using -DOPAE_BUILD_LEGACY=ON, please be sure to also specify -DOPAE_LEGACY_TAG=w.x.y-z.
+For example
+
+`$ cmake .. -DOPAE_BUILD_LEGACY=ON -DOPAE_LEGACY_TAG=2.0.10-2`
