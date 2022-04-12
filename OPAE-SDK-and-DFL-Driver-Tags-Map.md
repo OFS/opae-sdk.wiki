@@ -7,5 +7,5 @@
 ||linix-dfl-backport|n5010/fpga-ofs-dev-5.10-lts|sil1.7||
 |OFS2022.1|OPAE SDK|release/2.0.11|2.0.11-1|March, 2022|
 ||linux-dfl|fpga-ofs-dev-5.15-lts|ofs-2022.1-1||
-|OPAE2.1.0 Community Release|OPAE SDK|release/2.1.0|2.1.0-1|March, 2022|
+|OPAE2.1.0|OPAE SDK|release/2.1.0|2.1.0-1|March, 2022|
 ||linux-dfl|pga-upstream-dev-5.17-rc8|opae-2.1.0-1||
