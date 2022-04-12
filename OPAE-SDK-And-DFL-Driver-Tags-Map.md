@@ -9,7 +9,7 @@
 |Arrow Creek Pre-Beta|OPAE SDK and sub repos|release/2.0.9-1|2.0.9-2|November, 2021|
 ||linux-dfl|fpga-ofs-dev-5.10-lts|ofs-n6000-2||
 ||linux-dfl-backport|n5010/fpga-ofs-dev-5.10-lts|1.5||
-|Arrow Creek Beta1|OPAE SDK and sub repos|release/2.0.10|2.0.10-2|December, 2021|
+|Arrow Creek Beta1|OPAE SDK and sub repos|release/2.0.9-1|2.0.9-4|December, 2021|
 ||linux-dfl|fpga-ofs-dev-5.10-lts|ofs-n6000-3||
 ||linix-dfl-backport|n5010/fpga-ofs-dev-5.10-lts|sil1.7||
 |OFS2022.1|OPAE SDK|release/2.0.11|2.0.11-1|March, 2022|
