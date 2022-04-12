@@ -1,7 +1,14 @@
 | **Release** | **Repository** | **Branch** | **Tag** | **Notes** | 
 |---|---|---|---|---|
+|OFS2.0 Alpha|OPAE SDK and sub repos|release/2.0.5-1|2.0.5-1|July, 2021|
+||linux-dfl|fpga-ofs-dev-5.10-lts|ofs-2.0.0-1||
+|OFS2.0 Beta|OPAE SDK and sub repos|release/2.0.8-1|2.0.8-3|October, 2021|
+||linux-dfl|fpga-ofs-dev-5.10-lts|ofs-2.0.0-3||
 |OFS2.1|OPAE SDK and sub repos|release/2.0.10|2.0.10-2|December, 2021|
 ||linux-dfl|fpga-ofs-dev-5.10-lts|ofs-2.1.0-1||
+|Arrow Creek Pre-Beta|OPAE SDK and sub repos|release/2.0.9-1|2.0.9-2|November, 2021|
+||linux-dfl|fpga-ofs-dev-5.10-lts|ofs-n6000-2||
+||linux-dfl-backport|n5010/fpga-ofs-dev-5.10-lts|1.5||
 |Arrow Creek Beta1|OPAE SDK and sub repos|release/2.0.10|2.0.10-2|December, 2021|
 ||linux-dfl|fpga-ofs-dev-5.10-lts|ofs-n6000-3||
 ||linix-dfl-backport|n5010/fpga-ofs-dev-5.10-lts|sil1.7||
