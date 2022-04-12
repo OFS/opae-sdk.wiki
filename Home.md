@@ -23,3 +23,11 @@ When building from the release branches and using -DOPAE_BUILD_LEGACY=ON, please
 For example
 
 `$ cmake .. -DOPAE_BUILD_LEGACY=ON -DOPAE_LEGACY_TAG=2.0.10-2`
+
+
+## March 30, 2022 Open Programmable Acceleration Engine (OPAE) 2.1.0 Release Announcement
+We are pleased to announce Open Programmable Acceleration Engine (OPAE) 2.1.0 community release today.
+
+Please see OPAE2.1.0 Release Notes [here](https://github.com/OPAE/opae-sdk/releases/tag/2.1.0-1).
+
+For OPAE2.1.0 documents, please see [here](https://opae.github.io/2.1.0/index.html).
