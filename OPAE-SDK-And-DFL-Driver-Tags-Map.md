@@ -16,3 +16,5 @@
 ||linux-dfl|fpga-ofs-dev-5.15-lts|ofs-2022.1-1||
 |OPAE2.1.0|OPAE SDK|release/2.1.0|2.1.0-1|March, 2022|
 ||linux-dfl|pga-upstream-dev-5.17-rc8|opae-2.1.0-1||
+|OFS2022.2|OPAE SDK|release/2.1.1|2.1.1-1|July, 2022|
+||linux-dfl|fpga-ofs-dev-5.15-lts|ofs-2022.2-1||
